@@ -16,6 +16,8 @@ Note for Amazon Copyright Team: Because U.S. Copyright Registration No. VAu 1-55
 • Purpose: Confirms exclusive legal ownership and federal copyright registration validity. (Sensitive personal contact details have been redacted for privacy; full unredacted copy is available to Amazon upon request.)
  [VAu1554587.pdf](README.assets/VAu1554587.pdf)
 
+![17969982809416](README.assets/17969982809416.png)
+
 3. Side-by-Side Visual Comparison (Original 2D Artwork vs. Infringing Products)
 
 • Left: Our registered original 2D Highland cow vector artwork (the deposit copy registered under VAu 1-554-587).
